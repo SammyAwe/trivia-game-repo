@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A browser-based trivia game built with vanilla JavaScript." />
+    <title>Trivia Game</title>
+
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body>
+    <!-- Background Shapes -->
+    <div id="background-shapes"></div>
+
+    <!-- Hero Header -->
+    <header>
+      <h1>🎲 Trivia Challenge</h1>
+      <p>Test your knowledge & have fun!</p>
+    </header>
+
+    <main>
+      <!-- Game Setup Card -->
+      <section id="setup">
+        <img src="/src/quiz-icon.jpeg" alt="Quiz Icon" class="hero-icon" />
+
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="9">General Knowledge</option>
+          <option value="18">Science: Computers</option>
+          <option value="23">History</option>
+        </select>
+
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+
+        <button id="start-btn">Start Game</button>
+      </section>
+
+      <!-- Game Area -->
+      <section id="game" hidden></section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/background.js"></script>
+  </body>
+</html>
